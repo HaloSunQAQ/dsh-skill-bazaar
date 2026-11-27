@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill Market",
+    "description": "Open the skill market from the sidebar: browse CherryIN and skills.sh as separate sources, with automatic Chinese titles and summaries, and install a skill into ~/.agents/skills or a chosen skills folder in one click."
+  }
+}

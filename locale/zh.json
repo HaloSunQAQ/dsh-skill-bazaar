@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "技能市场",
+    "description": "在侧边栏打开技能市场：CherryIN 与 skills.sh 双源分开浏览，非中文名称和简介自动翻译，一键安装到 ~/.agents/skills 或所选的技能目录。"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "dsh-skill-bazaar",
+  "version": "1.0.0",
+  "description": "Skill market for DeepSeek Harness: browse CherryIN and skills.sh side by side, read Chinese titles and summaries, and install any skill into .agents with one click. · DSH 技能市场：CherryIN 与 skills.sh 双源分开浏览，自动中文简介，一键装到 .agents。",
+  "type": "module",
+  "license": "MIT",
+  "author": "halosunqaq",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "skills",
+    "market",
+    "cherryin",
+    "skills.sh"
+  ],
+  "homepage": "https://github.com/halosunqaq/dsh-skill-bazaar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/halosunqaq/dsh-skill-bazaar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/halosunqaq/dsh-skill-bazaar/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0-0 || >=0.2.3-alpha.0 <0.3.0-0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "icon-180.png",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

@@ -59,7 +59,7 @@ dsh plugin --profile <profile> add github:halosunqaq/dsh-skill-bazaar
 
 ## HTTP 路由与权限
 
-所有路由挂在 `api/skill-bazaar/` 下，并且**只接受本机回环请求**（非 loopback 直接 403），没有其他鉴权：
+所有路由挂在 `api/skill-bazaar/` 下，走 DSH 宿主自己的准入校验：`auth: 'required'`，只有已登录的宿主会话（owner Peer）才能访问，浏览器里随便打开的第三方网页调用会被宿主拒绝；此外还保留一层本机回环限制（非 loopback 直接 403）。插件自身不做账号体系，也没有额外的口令。
 
 | 路由 | 方法 | 说明 |
 |---|---|---|

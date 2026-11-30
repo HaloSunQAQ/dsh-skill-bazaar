@@ -1,6 +1,6 @@
 {
   "name": "dsh-skill-bazaar",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skill market for DeepSeek Harness: browse CherryIN and skills.sh side by side, read Chinese titles and summaries, and install any skill into .agents with one click. · DSH 技能市场：CherryIN 与 skills.sh 双源分开浏览，自动中文简介，一键装到 .agents。",
   "type": "module",
   "license": "MIT",
@@ -24,7 +24,7 @@
     "url": "https://github.com/halosunqaq/dsh-skill-bazaar/issues"
   },
   "engines": {
-    "dsh": ">=0.2.0 <0.3.0-0 || >=0.2.3-alpha.0 <0.3.0-0"
+    "dsh": ">=0.2.3-0 <0.3.0"
   },
   "exports": {
     ".": "./index.js",

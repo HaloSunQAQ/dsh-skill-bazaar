@@ -1274,7 +1274,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/sources',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!isLoopback(req)) return writeJson(res, 403, { error: 'forbidden: loopback-only' });
         try {
@@ -1348,7 +1348,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/skills',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'GET')) return;
         try {
@@ -1368,7 +1368,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/skill',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'GET')) return;
         try {
@@ -1442,7 +1442,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/install',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'POST')) return;
         try {
@@ -1481,7 +1481,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/targets',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'GET')) return;
         try {
@@ -1494,7 +1494,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/resolve',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'GET')) return;
         try {
@@ -1516,7 +1516,7 @@ export function apply(ctx, config = {}) {
     {
       kind: 'exact',
       path: '/api/skill-bazaar/installed',
-      auth: 'anonymous',
+      auth: 'required',
       handler: async (req, res) => {
         if (!guard(req, res, 'GET')) return;
         try {

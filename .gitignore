@@ -1,0 +1,6 @@
+node_modules/
+*.log
+*.tgz
+.plugin-market-cache/
+.local/
+.publish/
